@@ -1,0 +1,12 @@
+services:
+  ros2:
+    build: .
+    container_name: ros2_dev
+
+    stdin_open: true
+    tty: true
+
+    network_mode: host
+
+    volumes:
+      - .:/workspace
